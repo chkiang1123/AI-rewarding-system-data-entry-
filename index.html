@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Reward Logging System</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; padding: 20px; display: flex; justify-content: center; align-items: center; min-height: 90vh; margin: 0; }
+        .form-container { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); width: 100%; max-width: 400px; }
+        h2 { text-align: center; color: #333; margin-bottom: 20px; margin-top: 0; }
+        label { font-weight: bold; display: block; margin-top: 15px; color: #555; }
+        input, select, textarea { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; font-size: 14px; }
+        textarea { resize: vertical; height: 80px; }
+        button { width: 100%; background-color: #4CAF50; color: white; padding: 12px; border: none; border-radius: 4px; margin-top: 25px; font-size: 16px; cursor: pointer; font-weight: bold; transition: 0.2s; }
+        button:hover { background-color: #45a049; }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>🏆 Reward Log System</h2>
+    
+    <form action="https://script.google.com/macros/s/AKfycby0faZ1OOUKj9eX9QYFPMyAIB-mhs5r8oOmh112fpSur3UU04whXijQjVshKb7V_kXj/exec" method="POST">
+        
+        <label for="teacherName">Teacher's Name</label>
+        <select name="teacherName" id="teacherName" required>
+            <option value="" disabled selected>Select your name</option>
+            <option value="Chan Hin Chiu">Chan Hin Chiu</option>
+            <option value="Chan Ka Ying, Anna">Chan Ka Ying, Anna</option>
+            <option value="Chan Kwok Keung">Chan Kwok Keung</option>
+            <option value="Chan Kwok Kwan">Chan Kwok Kwan</option>
+            <option value="Chan Lok Hin">Chan Lok Hin</option>
+            <option value="Chan Oi Yan, Irene">Chan Oi Yan, Irene</option>
+            <option value="Chan Shuk Man">Chan Shuk Man</option>
+            <option value="Chan Tsz Man">Chan Tsz Man</option>
+            <option value="Chan Wing Yin, Winnie">Chan Wing Yin, Winnie</option>
+            <option value="Chan Yau Sing">Chan Yau Sing</option>
+            <option value="Chan Ying Yuk">Chan Ying Yuk</option>
+            <option value="Chan Yuk Wah">Chan Yuk Wah</option>
+            <option value="Chan Yung Cheung">Chan Yung Cheung</option>
+            <option value="Cheung Chi Wai">Cheung Chi Wai</option>
+            <option value="Cheung Hoi Ning">Cheung Hoi Ning</option>
+            <option value="Cheung Ka Man">Cheung Ka Man</option>
+            <option value="Cheung Man Bun">Cheung Man Bun</option>
+            <option value="Chu Ki Cheong">Chu Ki Cheong</option>
+            <option value="Chui Fung Ming, Trinni">Chui Fung Ming, Trinni</option>
+            <option value="Chung Yuen Wah">Chung Yuen Wah</option>
+            <option value="Fong Pik Yuk">Fong Pik Yuk</option>
+            <option value="Heung Pak Yan">Heung Pak Yan</option>
+            <option value="Hung Chun Man">Hung Chun Man</option>
+            <option value="Hussain Nibla Shabir">Hussain Nibla Shabir</option>
+            <option value="Kiang Chi Hong">Kiang Chi Hong</option>
+            <option value="Kong Lai Han">Kong Lai Han</option>
+            <option value="Koo Yiu">Koo Yiu</option>
+            <option value="Kwok Pui Pui, Alison">Kwok Pui Pui, Alison</option>
+            <option value="Lam Ka Yan">Lam Ka Yan</option>
+            <option value="Lam Mei Po">Lam Mei Po</option>
+            <option value="Lam On Nei">Lam On Nei</option>
+            <option value="Lam Shuk Ying">Lam Shuk Ying</option>
+            <option value="Lam Wai Ling">Lam Wai Ling</option>
+            <option value="Lam Wai Man">Lam Wai Man</option>
+            <option value="Lau Nga Man">Lau Nga Man</option>
+            <option value="Lau Wing Kwan">Lau Wing Kwan</option>
+            <option value="Leung Pui Ling">Leung Pui Ling</option>
+            <option value="Li Chi Shing">Li Chi Shing</option>
+            <option value="Li Silin">Li Silin</option>
+            <option value="Lo Chiu Wing">Lo Chiu Wing</option>
+            <option value="Lui Yu Fong, Esther">Lui Yu Fong, Esther</option>
+            <option value="Mak Sin Yee">Mak Sin Yee</option>
+            <option value="Mak Shuk Man">Mak Shuk Man</option>
+            <option value="Mak Tsui Han">Mak Tsui Han</option>
+            <option value="Ng Oi Yan">Ng Oi Yan</option>
+            <option value="Sha Wai Pak">Sha Wai Pak</option>
+            <option value="Suen Chun Long">Suen Chun Long</option>
+            <option value="Sung Lai Ying">Sung Lai Ying</option>
+            <option value="Toa Wai Fook">Toa Wai Fook</option>
+            <option value="Tsao Man Fai">Tsao Man Fai</option>
+            <option value="Wong Kwok Tai">Wong Kwok Tai</option>
+            <option value="Wong Shing Fung">Wong Shing Fung</option>
+            <option value="Wong Suk Yin">Wong Suk Yin</option>
+            <option value="Yao Hing Man">Yao Hing Man</option>
+            <option value="Yip Kin Man">Yip Kin Man</option>
+            <option value="Yu Siu Ping">Yu Siu Ping</option>
+        </select>
+
+        <label for="rewardingClass">Rewarding Class</label>
+        <select name="rewardingClass" id="rewardingClass" required>
+            <option value="" disabled selected>Select a class</option>
+            <option value="1A">1A</option>
+            <option value="1B">1B</option>
+            <option value="1C">1C</option>
+            <option value="1D">1D</option>
+        </select>
+
+        <label for="reason">Reason for Reward</label>
+        <textarea name="reason" id="reason" placeholder="Briefly describe why..." required></textarea>
+
+        <button type="submit">Submit Reward</button>
+    </form>
+</div>
+
+</body>
+</html>
